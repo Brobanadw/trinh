@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trang web giới thiệu bản thân</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            color: #1f2937;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .trang-chinh {
+            max-width: 820px;
+            margin: auto;
+            background-color: white;
+            border: 1px solid #d1d5db;
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .dau-trang {
+            text-align: center;
+            background-color: #1e40af;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .dau-trang h1 {
+            margin: 0 0 8px;
+            font-size: 24px;
+        }
+
+        .dau-trang p {
+            margin: 0;
+            font-size: 14px;
+            color: #dbeafe;
+        }
+
+        .anh-dai-dien {
+            border-radius: 50%;
+            border: 3px solid white;
+            margin-bottom: 10px;
+            object-fit: cover;
+        }
+
+        .menu {
+            background-color: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 6px;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .menu a {
+            color: #1e40af;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 5px 8px;
+            font-size: 13px;
+            display: inline-block;
+        }
+
+        .menu a:hover {
+            color: #dc2626;
+            text-decoration: underline;
+        }
+
+        .khung {
+            background-color: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-left: 5px solid #1e40af;
+            border-radius: 6px;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            font-size: 18px;
+            border-bottom: 1px solid #d1d5db;
+            padding-bottom: 6px;
+            margin-top: 0;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e0e7ff;
+            width: 30%;
+            color: #1e3a8a;
+        }
+
+        a {
+            color: #1d4ed8;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .trang-chinh {
+                padding: 12px;
+            }
+
+            .menu a {
+                margin: 5px;
+            }
+
+            th, td {
+                padding: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="trang-chinh">
+
+    <div class="dau-trang">
+        <img class="anh-dai-dien"
+             src="anh.jfif"
+             alt="Ảnh đại diện"
+             width="110"
+             height="110">
+
+        <h1>GIỚI THIỆU BẢN THÂN</h1>
+        <p>Trang thông tin cá nhân – Tin học 12</p>
+    </div>
+
+    <div class="menu">
+        <a href="#muc1">1. Thông tin</a>
+        <a href="#muc2">2. Học vấn</a>
+        <a href="#muc3">3. Tính cách</a>
+        <a href="#muc4">4. Sở thích</a>
+        <a href="#muc5">5. Kỹ năng</a>
+        <a href="#muc6">6. Định hướng</a>
+        <a href="#muc7">7. Lời kết</a>
+        <a href="#muc8">8. Liên kết</a>
+    </div>
+
+    <div class="khung" id="muc1">
+        <h2>1. Thông tin cơ bản</h2>
+        <table>
+            <tr>
+                <th>Họ và tên thật</th>
+                <td><strong>Nguyễn Đặng Trình</strong></td>
+            </tr>
+            <tr>
+                <th>Biệt danh</th>
+                <td><em>Không có</em></td>
+            </tr>
+            <tr>
+                <th>Ngày sinh</th>
+                <td>23/02/2009</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="khung" id="muc2">
+        <h2>2. Xuất thân và học vấn</h2>
+        <ul>
+            <li><strong>Quê quán:</strong> Quảng Ngãi</li>
+            <li><strong>Trường:</strong> THPT Lê Trung Đình</li>
+            <li><strong>Lớp:</strong> 12C4</li>
+        </ul>
+    </div>
+
+    <div class="khung" id="muc3">
+        <h2>3. Tính cách</h2>
+        <ul>
+            <li>Hòa đồng, thân thiện, dễ gần.</li>
+            <li>Chăm chỉ, ham học hỏi.</li>
+        </ul>
+    </div>
+
+    <div class="khung" id="muc4">
+        <h2>4. Sở thích</h2>
+        <ul>
+            <li>Đọc sách và nghe nhạc.</li>
+            <li>Chơi thể thao, khám phá điều mới.</li>
+        </ul>
+    </div>
+
+    <div class="khung" id="muc5">
+        <h2>5. Kỹ năng</h2>
+        <ul>
+            <li>Giao tiếp và làm việc nhóm tốt.</li>
+            <li>Quản lý thời gian, sử dụng tin học cơ bản.</li>
+        </ul>
+    </div>
+
+    <div class="khung" id="muc6">
+        <h2>6. Định hướng tương lai</h2>
+        <p>
+            Không ngừng học hỏi, trau dồi kiến thức và rèn luyện
+            kỹ năng chuyên môn để hoàn thiện bản thân, hướng tới
+            trở thành một người có ích và đạt được nhiều thành
+            công trong công việc lẫn cuộc sống.
+        </p>
+    </div>
+
+    <div class="khung" id="muc7">
+        <h2>7. Lời kết</h2>
+        <p>
+            Cảm ơn mọi người đã dành thời gian đọc phần giới thiệu
+            của mình. Rất vui được làm quen và đồng hành cùng
+            mọi người trong thời gian tới!
+        </p>
+    </div>
+
+    <div class="khung" id="muc8">
+        <h2>8. Liên kết và kết nối</h2>
+        <ul>
+            <li><strong>Mạng xã hội:</strong> Không có</li>
+            <li><strong>Email:</strong> Không có</li>
+            <li><strong>Số điện thoại:</strong> Không có</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
